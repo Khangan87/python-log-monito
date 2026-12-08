@@ -1,0 +1,12 @@
+server:
+  - name: webserver
+    cpu: 75
+    memory: 65
+    disk: 80
+    status: running
+
+  - name: database
+    cpu: 90
+    memory: 85
+    disk: 70
+    status: running  
