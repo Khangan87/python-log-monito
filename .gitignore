@@ -1,3 +1,9 @@
 __pycache__/
 *.pyc
 .DS_store
+# Monitoring logs
+*.log
+
+# YAML validation test files
+empty_server.yaml
+invalid_server.yaml
